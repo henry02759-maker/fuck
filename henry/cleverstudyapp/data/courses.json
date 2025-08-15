@@ -1,0 +1,60 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "JavaScript Fundamentals",
+      "description": "Learn the basics of JavaScript programming",
+      "notes": "Variables: let, const, var\nFunctions: function declaration, arrow functions\nArrays and Objects\nDOM manipulation",
+      "quiz": [
+        {
+          "question": "What keyword is used to declare a constant?",
+          "options": [
+            "var",
+            "let",
+            "const",
+            "static"
+          ],
+          "correct": 2
+        },
+        {
+          "question": "Which method adds an element to the end of an array?",
+          "options": [
+            "push()",
+            "pop()",
+            "shift()",
+            "unshift()"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "HTML & CSS Basics",
+      "description": "Master the fundamentals of web development",
+      "notes": "HTML Structure: DOCTYPE, html, head, body\nCSS Selectors: class, id, element\nBox Model: margin, padding, border\nFlexbox and Grid layouts",
+      "quiz": [
+        {
+          "question": "Which HTML tag is used for the largest heading?",
+          "options": [
+            "<h6>",
+            "<h1>",
+            "<header>",
+            "<title>"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What does CSS stand for?",
+          "options": [
+            "Computer Style Sheets",
+            "Cascading Style Sheets",
+            "Creative Style Sheets",
+            "Colorful Style Sheets"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}

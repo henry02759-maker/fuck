@@ -1,0 +1,21 @@
+{
+  "name": "cleverstudyapp",
+  "version": "1.0.0",
+  "description": "Educational platform with course notes and quiz functionality",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "education",
+    "quiz",
+    "notes",
+    "learning"
+  ],
+  "author": "cleverStudy Team",
+  "license": "MIT"
+}
